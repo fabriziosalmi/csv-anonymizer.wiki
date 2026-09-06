@@ -1,0 +1,1 @@
+CSV Anonymizer · [Use it online](https://fabriziosalmi.github.io/csv-anonymizer/) · [README](https://github.com/fabriziosalmi/csv-anonymizer#readme) · [Issues](https://github.com/fabriziosalmi/csv-anonymizer/issues) · AGPL-3.0 · A fuzzer, not a compliance tool
